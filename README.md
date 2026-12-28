@@ -1,3 +1,66 @@
+# DCIT201 – PHP Object-Oriented Programming Assignment 2
+
+**Student Name:** Mavis Akua Danquah
+
+**Student ID:** 22475283
+
+**Course:** DCIT201 – Programming
+
+**Assignment:** Assignment 2 – Object-Oriented Programming in PHP
+
+**GitHub Repository:** https://github.com/MavisDanquahAkua/dcit201-assignment2-php-22475283
+
+## Project Description
+
+This project demonstrates the four main principles of Object-Oriented Programming (OOP) using PHP:
+
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
+4. Abstraction
+
+Each question is organised in its own folder and contains PHP files demonstrating the required concepts.
+
+## Project Structure
+
+- `q1-encapsulation/` – Student Academic Record
+- `q2-inheritance/` – Product Inheritance System
+- `q3-polymorphism/` – Payment System
+- `q4-abstraction/` – Report Exporters
+- `README.md` – Assignment documentation
+
+## How to Run the Programs
+
+PHP 8.1 or later is required.
+
+Open a terminal inside the relevant question folder and run:
+
+**Question 1**
+```bash
+php index.php
+```
+
+**Question 2**
+```bash
+php index.php
+```
+
+**Question 3**
+```bash
+php index.php
+```
+
+**Question 4**
+```bash
+php index.php
+```
+
+Question 4 also creates CSV and Markdown report files in its `output` folder when executed.
+
+
+
+
+
 ### Question 1: Encapsulation
 
 **Difference between private and readonly**
@@ -80,3 +143,10 @@ The formatHeader() and formatRow() methods are abstract because different export
 - **Trait:** Timestampable provides the stamp() method, which can be reused by the report exporter without needing another parent class.
 
 These three features help organise the code, reduce repetition and make it easier to create different report formats.
+
+
+
+
+## AI Use Statement
+
+I used ChatGPT as an AI assistance tool to help me understand the assignment requirements, develop and explain PHP code, organise the project files, and prepare the README documentation. I reviewed the provided code and explanations as part of my learning process.
