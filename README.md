@@ -150,3 +150,152 @@ These three features help organise the code, reduce repetition and make it easie
 ## AI Use Statement
 
 I used ChatGPT as an AI assistance tool to help me understand the assignment requirements, develop and explain PHP code, organise the project files, and prepare the README documentation. I reviewed the provided code and explanations as part of my learning process.
+
+
+
+## Sample Program Outputs
+
+### Question 1: Encapsulation
+
+```text
+===== STUDENT ACADEMIC RECORD =====
+
+Student ID: 22475283
+Student Name: Mavis Akua Danquah
+
+----- Adding Course Scores -----
+bool(true)
+bool(true)
+bool(true)
+
+----- Testing Invalid Scores -----
+bool(false)
+
+----- Testing Duplicate Course -----
+bool(false)
+
+----- Testing Invalid Course Code -----
+bool(false)
+
+----- Academic Summary -----
+Number of Courses: 3
+Average Score: 76
+
+----- Student Grades -----
+DCIT 201 Grade: A
+DCIT 202 Grade: B+
+DCIT 203 Grade: C+
+DCIT 205 Grade: N/A
+
+----- Testing Empty Name -----
+Error: Student name cannot be empty.
+
+----- Testing Private Scores -----
+Access denied: Scores are private.
+
+----- Testing Readonly Student ID -----
+Access denied: Student ID cannot be changed.
+```
+
+
+
+### Question 2: Inheritance
+
+**Expected Sample Output**
+
+```text
+===== CAMPUS SHOP PRODUCTS =====
+
+----- PRODUCT SUMMARIES -----
+Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expiry Date: 2026-06-15
+Peak Milk (FD-002) - GHS 25.00 | Expiry Date: 2027-12-30
+HP Laptop (EL-001) - GHS 4,500.00 | Warranty: 24 months
+Samsung Galaxy (SP-001) - GHS 3,500.00 | Warranty: 12 months | Storage: 256GB
+
+----- FOOD EXPIRY CHECK -----
+Jasmine Rice expired: Yes
+Peak Milk expired: No
+
+----- SMARTPHONE DISCOUNT -----
+Original Price: GHS 3,500.00
+Price after 10% discount: GHS 3,150.00
+Samsung Galaxy (SP-001) - GHS 3,150.00 | Warranty: 12 months | Storage: 256GB
+
+----- INHERITANCE CHECK -----
+Is SmartPhone an instance of Product? bool(true)
+Is SmartPhone an instance of ElectronicItem? bool(true)
+SmartPhone parent class: ElectronicItem
+
+----- SKU CHECK -----
+Phone SKU: SP-001
+
+===== TESTING COMPLETED =====
+```
+
+*Note: The expiry check assumes the program is run on 28 December 2026.*
+
+
+
+
+### Question 3: Polymorphism
+
+**Expected Sample Output**
+
+```text
+===== ONLINE CHECKOUT SYSTEM =====
+
+----- PAYMENT DETAILS -----
+Amount: GHS 200.00 | Method: Mobile Money (MTN) | Fee: GHS 2.00 | Total: GHS 202.00
+Amount: GHS 200.00 | Method: Card ending in 3456 | Fee: GHS 5.00 | Total: GHS 205.00
+Amount: GHS 200.00 | Method: Cash | Fee: GHS 0.00 | Total: GHS 200.00
+Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: GHS 203.50
+
+----- TOTAL PAYMENT FEES -----
+Total Fees: GHS 10.50
+
+----- INVALID PHONE NUMBER TEST -----
+Error: Phone number must be 10 digits and start with 0.
+
+===== TESTING COMPLETED =====
+```
+
+
+
+### Question 4: Abstraction
+
+**Expected Sample Output**
+
+```text
+===== STUDENT REPORT EXPORTER =====
+
+----- CSV REPORT -----
+
+Student Name,Student ID,Course,Score
+Ama Mensah,22475281,DCIT 201,85
+Kojo Asante,22475282,DCIT 201,72
+Mavis Danquah,22475283,DCIT 201,90
+Total records: 3
+Generated on 2026-12-28
+
+CSV file saved to: output/student_scores.csv
+
+----- MARKDOWN REPORT -----
+
+# Student Lab Scores
+| Student Name | Student ID | Course | Score |
+| --- | --- | --- | --- |
+| Ama Mensah | 22475281 | DCIT 201 | 85 |
+| Kojo Asante | 22475282 | DCIT 201 | 72 |
+| Mavis Danquah | 22475283 | DCIT 201 | 90 |
+
+**Total records:** 3
+
+Generated on 2026-12-28
+
+Markdown file saved to: output/student_scores.md
+
+----- ABSTRACT CLASS TEST -----
+Error: ReportExporter is abstract and cannot be instantiated directly.
+
+===== TESTING COMPLETED =====
+```
