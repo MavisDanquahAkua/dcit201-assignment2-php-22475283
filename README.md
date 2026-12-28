@@ -299,3 +299,8 @@ Error: ReportExporter is abstract and cannot be instantiated directly.
 
 ===== TESTING COMPLETED =====
 ```
+
+
+## Project Learning Outcome
+
+Through this assignment, I gained practical experience in applying the four principles of Object-Oriented Programming in PHP. I learned how to protect class properties using encapsulation, reuse code through inheritance, apply polymorphism using interfaces, and organise common behaviour through abstraction, abstract classes and traits.
