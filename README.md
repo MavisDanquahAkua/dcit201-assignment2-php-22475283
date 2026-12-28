@@ -304,3 +304,13 @@ Error: ReportExporter is abstract and cannot be instantiated directly.
 ## Project Learning Outcome
 
 Through this assignment, I gained practical experience in applying the four principles of Object-Oriented Programming in PHP. I learned how to protect class properties using encapsulation, reuse code through inheritance, apply polymorphism using interfaces, and organise common behaviour through abstraction, abstract classes and traits.
+
+
+
+## Submission Information
+
+This repository contains the PHP source files, documentation and report output files for all four questions of DCIT201 Assignment 2.
+
+The project is organised into four separate folders to make each OOP concept easy to identify and review.
+
+**Repository:** https://github.com/MavisDanquahAkua/dcit201-assignment2-php-22475283
